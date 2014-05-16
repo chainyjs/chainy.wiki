@@ -1,0 +1,12 @@
+## Roadmap to v1.0
+
+- [x] Get it awesome
+- [x] Get it working
+- [x] Figure out extension API
+- [ ] Have `Chainy.prototype.create()` keep the parent's extensions
+- [ ] Create a `fork` and `upstream` extension
+- [ ] Allow `require({set: require('chainy-my-awesome-better-setter')})` or the like, may not be needed as `addExtension('set', require('chainy-my-awesome-better-setter'))` could be used
+
+## Roadmap to v2.0
+
+There will be hopefully be no v2.0. Chainy will be final at v1.0, with innovations now occurring in plugins.
