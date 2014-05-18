@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" width="100"/> Chainy's Wiki
+# <a href="https://github.com/bevry/designs/tree/master/chainy" title="Open chainy logo source &amp; license information"><img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" width="100"/></a> Chainy's Wiki
 
 ### Use the right sidebar to navigate --------------------->
 
