@@ -16,7 +16,7 @@ Install the Chainy CLI to make installing plugins and bundles way easier:
 Use the Chainy CLI to install chainy and the common plugin bundle to our project
 
 ```
-chainy install bundle-common
+chainy install common
 ```
 
 
