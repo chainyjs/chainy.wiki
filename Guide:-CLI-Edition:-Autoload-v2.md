@@ -67,5 +67,5 @@ If you're wanting to specify exactly which installed plugins should be bundled w
 
 ```
 npm install -g browserify
-browserify -r chainy-core -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
+browserify -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
 ```
