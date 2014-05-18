@@ -14,7 +14,7 @@ Ensure npm is up to date
 [sudo] npm update -g npm
 ```
 
-Install Chainy and the Common Plugin Bundle to our project
+Install Chainy and the common plugin bundle to our project
 
 ```
 npm install --save chainy chainy-bundle-common
