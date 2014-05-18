@@ -1,3 +1,4 @@
+- [[Home]]
 - [Quickstart](https://github.com/chainyjs/chainy/wiki/Guide:-CLI-Edition:-Autoload-v2)
 - [Mastering Extensions](https://github.com/chainyjs/chainy/wiki/Guide)
 - [Creating Plugins](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Plugin)
