@@ -51,23 +51,26 @@ chainy bundle -o browser.js
 
 ## Power Users
 
-If you're wanting to specify exactly which plugins to install (instead of using any bundles), you can do that too:
+If you'd prefer to specify exactly which plugins to install (instead of using any bundles), you can do that too:
 
 ``` bash
-# Using the Chainy CLI
 chainy install set map swap
-
-# Using NPM
-npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
 ```
 
-If you're wanting to specify exactly which installed plugins should be loaded (instead of automatically loading all the installed plugins), you can do that too:
+If you'd prefer to use npm directly to install plugins and bundles (instead of using the Chainy CLI), you can do that too:
+
+``` bash
+npm install --save chainy-bundle-common
+npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
+``
+
+If you'd prefer to specify exactly which installed plugins should be loaded (instead of automatically loading all the installed plugins), you can do that too:
 
 ``` bash
 require('chainy-core').subclass().require('set', 'map', 'swap').create()
 ```
 
-If you're wanting to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too:
+If you'd prefer to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too:
 
 ```
 npm install -g browserify
