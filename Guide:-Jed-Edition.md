@@ -1,6 +1,3 @@
-
-Quick Start Guide
-
 First install Chainy
 
 ``` bash
