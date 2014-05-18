@@ -1,7 +1,7 @@
 - [Quickstart](https://github.com/chainyjs/chainy/wiki/Guide:-CLI-Edition:-Autoload-v2)
-- [Understanding Extensions](https://github.com/chainyjs/chainy/wiki/Guide)
-- [Creating a Plugin](https://github.com/chainyjs/chainy/wiki/Guide)
-- [Creating a Bundle](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Bundle-v2:-Cli-Edition)
+- [Mastering Extensions](https://github.com/chainyjs/chainy/wiki/Guide)
+- [Creating Plugins](https://github.com/chainyjs/chainy/wiki/Guide)
+- [Creating Bundles](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Bundle-v2:-Cli-Edition)
 - [Available CLI Commands](https://github.com/chainyjs/chainy/wiki/Guide:-Using-the-CLI:-Commands)
 - [[Showcase]]
   - [[Showcase Wishlist]]
