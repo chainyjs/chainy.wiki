@@ -10,10 +10,10 @@ cd my-chainy-project
 Install the Chainy CLI:
 
 ``` bash
-npm install -g chainy
+npm install -g chainy-cli
 ```
 
-Install chainy and some common plugins to our project:
+Using the Chainy CLI to install chainy and some common plugins to our project:
 
 ``` bash
 chainy install common
