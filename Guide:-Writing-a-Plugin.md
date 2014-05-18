@@ -7,7 +7,7 @@ mkdir chainy-plugin-myplugin
 cd chainy-plugin-myplugin
 ```
 
-Then use the Chainy CLI to scaffold the structure for your plugin:
+Then use the Chainy CLI to scaffold the structure of your plugin (it will ask you a few questions):
 
 ``` bash
 chainy create-plugin
