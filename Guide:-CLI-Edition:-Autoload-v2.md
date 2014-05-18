@@ -22,7 +22,7 @@ chainy install common
 
 ## Use Chainy
 
-The following will use all our installed plugins to convert each item in an array to uppercase and join them together with an exclamation mark at the end:
+The following will autoload our installed plugins, using them to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
 require('chainy').create()
