@@ -9,6 +9,7 @@ Essentials:
 - [x] Figure out how plugins and bundles will be created and installed
 - [x] Figure out whether to keep the name `extensions` or go back to `plugins` (done, see [[Glossary]])
 - [ ] Have `Chainy.prototype.create()` keep the parent's extensions
+- [ ] Rip out plugins from main repo
 - [ ] Create the Chainy CLI
   - [ ] Figure out whether to publish `chainy-autoload`, or `chainy-core`
 - [ ] Finish the documentation
