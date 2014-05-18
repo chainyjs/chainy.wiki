@@ -8,7 +8,7 @@ There are three extension types in Chainy:
 - `utility` which is an extension added directly to the chain's object
 - `custom`  which is an extension that adds itself
 
-The default extension type is `action`.
+The default extension type is `action`, however you should always specify the extension type for clarity and consistency.
 
 
 ### Action Extensions
