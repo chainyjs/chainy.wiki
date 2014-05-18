@@ -63,7 +63,7 @@ These are not yet documented.
 
 
 
-## Old
+## How Extensions Work (may no longer be needed)
 
 
 Plugins are injected into the Chainy prototype using the `Chainy.addPlugin(name, method)` method:
