@@ -1,1 +1,3 @@
-Welcome to the Chainy wiki. Use the right sidebar to navigate. ---------------------------------------->
+Welcome to the Chainy wiki. Use the right sidebar to navigate.
+
+------------------------------------------------------------------------------------->
