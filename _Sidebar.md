@@ -7,3 +7,4 @@
 - [[Showcase]]
   - [[Showcase Wishlist]]
 - [[Roadmap]]
+- [[Glossary]]
