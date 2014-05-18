@@ -2,7 +2,7 @@
 
 ### Use the right sidebar to navigate --------------------->
 
-Chainy is still heavily under construction, probably nothing mentioned here will work yet.
+Chainy is still under heavy construction, probably nothing mentioned here will work yet.
 
 ### Other Links
 
