@@ -10,7 +10,7 @@ cd chainy-plugin-mybundle
 Then use the Chainy CLI to create our bundle for the `set`, `map`, and `swap` plugins:
 
 ``` bash
-chainy bundle set map swap
+chainy create-bundle set map swap
 ```
 
 Then publish our plugin:
