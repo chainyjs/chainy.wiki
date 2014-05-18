@@ -1,7 +1,5 @@
 ## Writing Extensions
 
-### Types
-
 There are three extension types in Chainy:
 
 - `action`  which is an extension added to the chain's task runner queue
