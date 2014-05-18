@@ -1,6 +1,6 @@
 If you find yourself always installing certain plugins again and again, you can create a bundle for them.
 
-First create a directory for your bundle:
+Create a directory for your bundle:
 
 ``` bash
 mkdir chainy-plugin-mybundle
