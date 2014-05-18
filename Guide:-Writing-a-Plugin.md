@@ -1,0 +1,37 @@
+If you've created an extension that you love, you can share it with others by making it into a plugin.
+
+First create a new directory for your plugin to live in:
+
+``` bash
+mkdir chainy-plugin-myplugin
+cd chainy-plugin-myplugin
+```
+
+Then use the Chainy CLI to scaffold the structure for your plugin:
+
+``` bash
+chainy create-plugin
+```
+
+Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
+
+``` javascript
+require('chainy').create().addExtension('set', 'action', function(data){
+    this.data = data
+})
+```
+
+Into something that looks like this:
+
+``` javascript
+module.exports = function(data){
+    this.data = data
+}
+module.exports.extensionType = 'action'
+```
+
+Then publish your plugin so that it can be installed by yourself and others:
+
+``` bash
+npm publish
+```
