@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" width="115"/> Chainy's Wiki
 
-### Use the right sidebar to navigate
+### Use the right sidebar to navigate --------------------->
 
 Chainy is still heavily under construction, probably nothing mentioned here will work yet.
 
