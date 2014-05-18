@@ -13,10 +13,10 @@ Install the Chainy CLI to make installing plugins and bundles way easier:
 [sudo] npm install -g chainy
 ```
 
-Install the common plugin bundle
+Use the Chainy CLI to install chainy and the common plugin bundle to our project
 
 ```
-npm install bundle-common
+chainy install bundle-common
 ```
 
 
