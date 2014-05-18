@@ -13,7 +13,7 @@ Install the Chainy CLI (optional):
 npm install -g chainy
 ```
 
-Install chainy and a bunch of common plugins to our project:
+Install chainy and some common plugins to our project:
 
 ```
 # Using the Chainy CLI
