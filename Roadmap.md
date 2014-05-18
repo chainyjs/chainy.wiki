@@ -1,12 +1,16 @@
 ## Roadmap to v1.0
 
+Essentials:
+
 - [x] Get it awesome
 - [x] Get it working
 - [x] Figure out extension API
 - [x] Prevent base prototypes from being extended
+- [x] Figure out how plugins and bundles will be created and installed
 - [ ] Have `Chainy.prototype.create()` keep the parent's extensions
 - [ ] Create the Chainy CLI
   - [ ] Figure out whether to publish `chainy-autoload`, or `chainy-core`
+- [ ] Finish the documentation
 
 Optionals:
 
