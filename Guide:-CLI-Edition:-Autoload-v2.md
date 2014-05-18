@@ -45,7 +45,7 @@ require('chainy').create()
 You can create a browserify bundle of chainy and all the installed plugins using the Chainy CLI that we installed earlier and the `bundle` command:
 
 ```
-chainy bundle -o browser.js
+chainy browserify -o browser.js
 ```
 
 
