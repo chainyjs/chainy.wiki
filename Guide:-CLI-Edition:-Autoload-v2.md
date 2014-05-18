@@ -5,19 +5,18 @@ Create your project if you haven't already done so
 ``` bash
 mkdir my-chainy-project
 cd my-chainy-project
-npm init
 ```
 
-Ensure npm is up to date
+Install the Chainy CLI to make installing plugins and bundles way easier:
 
 ``` bash
-[sudo] npm update -g npm
+[sudo] npm install -g chainy
 ```
 
-Install chainy with the common plugin bundle to our project
+Install the common plugin bundle
 
 ```
-npm install --save chainy chainy-bundle-common
+npm install bundle-common
 ```
 
 
@@ -53,7 +52,6 @@ browserify -r chainy -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-
 If that's too much for you, you can use the Chainy CLI to do the same thing:
 
 ```
-npm install -g chainy
 chainy bundle -o browser.js
 ```
 
