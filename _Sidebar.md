@@ -1,0 +1,3 @@
+- [Quickstart](https://github.com/chainyjs/chainy/wiki/Guide:-CLI-Edition:-Autoload-v2)
+- [Creating a Bundle](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Bundle-v2:-Cli-Edition)
+- [Available CLI Commands](https://github.com/chainyjs/chainy/wiki/Guide:-Using-the-CLI:-Commands)
