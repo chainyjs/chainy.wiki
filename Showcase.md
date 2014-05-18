@@ -3,16 +3,14 @@ A place to showcase the cool chains you've put together
 ### Geojson your github community
 
 ``` javascript
-var Chainy = require('chainy').subclass()
-	.require(['set', 'feed', 'flatten', 'count', 'uniq', 'hasField', 'map', 'geocode', 'done', 'swap', 'pipe', 'log']);
-
-Chainy.create()
+// chainy install set feed flatten count uniq hasField map geocode swap pipe log
+require('chainy').create()
 	// Specifiy the github organisations to fetch members for
 	.set(['bevry','browserstate','ideashare','interconnectapp','docpad'])
 
 	// Fetch the public members for the organisations
 	.map(function(org, complete){
-		Chainy.create()
+		this.create()
 			.feed("https://api.github.com/orgs/"+org+"/public_members")
 			.done(complete);
 	})
@@ -25,7 +23,7 @@ Chainy.create()
 
 	// Now lets replace the shallow member details with their full github profile details via the profile api
 	.map(function(user, complete){
-		Chainy.create()
+		this.create()
 			.feed(user.url)
 			.done(complete);
 	})
@@ -35,7 +33,7 @@ Chainy.create()
 
 	// With the location, geocode it, and set the result to the coordinates field
 	.map(function(user, complete){
-		Chainy.create()
+		this.create()
 			.set(user.location)
 			.geocode()
 			.done(function(err, result){
@@ -95,8 +93,8 @@ Chainy.create()
 
 ``` javascript
 // Fetch the cwd's branches, and convert them into an array
-var Chainy = require('chainy').subclass().require(['exec', 'swap', 'log']);
-Chainy.create()
+// chainy install exec swap log
+require('chainy').create()
     .exec('git branch --no-color')
     .swap(function(value){
         return value.replace('*', '').replace(/ |^\s+|\s+$/g, '').split('\n');
@@ -109,8 +107,8 @@ Chainy.create()
 
 ``` javascript
 // Fetch the cwd's branches, and delete each of them except master from the git remote
-var Chainy = require('chainy').subclass().require(['exec', 'swap', 'forEach', 'done']);
-Chainy.create()
+// chainy install exec swap each done
+require('chainy').create()
 	.exec('git branch --no-color')
 	.swap(function(value){
 		return value.replace('*', '').replace(/ /g, '').split('\n').filter(function(value){
@@ -118,8 +116,8 @@ Chainy.create()
 			return true;
 		});
 	})
-	.forEach(function(value, complete){
-		Chainy.create()
+	.map(function(value, complete){
+		this.create()
 			.exec(function(){
 				return 'git push origin :'+value;
 			})
