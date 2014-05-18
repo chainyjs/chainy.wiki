@@ -14,11 +14,18 @@ Ensure npm is up to date
 [sudo] npm update -g npm
 ```
 
-Install Chainy and the common plugin bundle to our project
+Install chainy with the common plugin bundle to our project
 
 ```
-npm install --save chainy chainy-bundle-common
+npm install --save chainy-bundle-common
 ```
+
+Alternatively, if you're a power-user wanting to manually specify exactly which plugins to install instead of using the bundle, you can do that too:
+
+``` bash
+npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
+```
+
 
 ## Use Chainy
 
@@ -39,10 +46,10 @@ require('chainy').create()
     })
 ```
 
-Alternatively, if you're a power-user and you'd like to manually specify exactly which installed plugins should be loaded and how, you can do the following:
+Alternatively, if you're a power-user wanting to manually specify exactly which installed plugins should be loaded instead of loading them automatically, you can do that too:
 
 ``` bash
-require('chainy-core').subclass().require('set', 'map', 'swap').create()
+require('chainy').subclass().require('set', 'map', 'swap').create()
 ```
 
 
