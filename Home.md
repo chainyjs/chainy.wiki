@@ -1,4 +1,4 @@
-Welcome to the Chainy wiki. Use the right sidebar to navigate.
+Welcome to the Chainy wiki. __Use the right sidebar to navigate.__
 
 Chainy is still heavily under construction, probably nothing mentioned here will work yet.
 
