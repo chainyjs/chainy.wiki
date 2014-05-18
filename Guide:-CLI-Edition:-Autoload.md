@@ -49,7 +49,7 @@ require('chainy').create()
 Alternatively, if you're a power-user wanting to manually specify exactly which installed plugins should be loaded instead of loading them automatically, you can do that too:
 
 ``` bash
-require('chainy').subclass().require('set', 'map', 'swap').create()
+require('chainy').subclass({requireInstalled: false}).require('set', 'map', 'swap').create()
 ```
 
 
