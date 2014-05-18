@@ -59,7 +59,7 @@ You can create a browserify bundle using:
 
 ```
 npm install -g browserify
-browserify -r chainy-core chainy-plugin-set chainy-plugin-map chainy-plugin-swap -o browser.js
+browserify -r chainy chainy-plugin-set chainy-plugin-map chainy-plugin-swap -o browser.js
 ```
 
 If that's too much for you, you can use the Chainy CLI to do the same thing:
