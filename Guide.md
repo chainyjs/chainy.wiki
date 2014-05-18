@@ -1,16 +1,5 @@
 This page is under construction.
 
-
-## Existing Examples
-
-[See the `examples` directory](https://github.com/bevry/chainy/blob/master/examples#files)
-
-
-## Existing Extensions
-
-[See the `src/lib/plugins` directory](https://github.com/bevry/chainy/blob/master/src/lib/plugins#files)
-
-
 ## Writing Extensions
 
 There are three extension types in Chainy:
