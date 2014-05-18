@@ -40,7 +40,7 @@ require('chainy').create()
 ```
 
 
-## Using Chainy on the Client-Side
+## Use Chainy on the Client-Side
 
 You can create a browserify bundle of chainy and all the installed plugins using the Chainy CLI that we installed earlier and the `bundle` command:
 
