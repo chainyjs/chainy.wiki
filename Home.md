@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" width="95"/> Chainy's Wiki
+# <img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" width="50"/> Chainy's Wiki
 
 ### Use the right sidebar to navigate --------------------->
 
