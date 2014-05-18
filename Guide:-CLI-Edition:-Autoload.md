@@ -22,7 +22,7 @@ npm install --save chainy chainy-bundle-common
 
 ## Use Chainy
 
-The following will require all the installed plugins automatically, and using them convert each item in an array to uppercase and join them together with an exclamation mark at the end:
+The following will use all our installed plugins to convert each item in an array to uppercase and join them together with an exclamation mark at the end:
 
 ``` javascript
 require('chainy').create()
@@ -37,6 +37,12 @@ require('chainy').create()
         if (err)  throw err
         console.log('result:', result)  // result: SOME DATA!
     })
+```
+
+Alternatively, if you're a power-user and you'd like to manually specify exactly which installed plugins should be loaded and how, you can do the following:
+
+``` bash
+require('chainy-core').subclass().require('set', 'map', 'swap').create()
 ```
 
 
