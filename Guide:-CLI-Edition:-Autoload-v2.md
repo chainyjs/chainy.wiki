@@ -13,7 +13,7 @@ Install the Chainy CLI
 npm install -g chainy
 ```
 
-Use the Chainy CLI to install chainy and the common plugin bundle to our project
+Use the Chainy CLI to install chainy a bunch of common plugins to our project
 
 ```
 chainy install common
