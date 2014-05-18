@@ -1,22 +1,26 @@
 ## Installation
 
-Create your project if you haven't already done so
+Create your project if you haven't already done so:
 
 ``` bash
 mkdir my-chainy-project
 cd my-chainy-project
 ```
 
-Install the Chainy CLI
+Install the Chainy CLI (optional):
 
 ``` bash
 npm install -g chainy
 ```
 
-Use the Chainy CLI to install chainy with the common plugin bundle to our project
+Install chainy and a bunch of common plugins to our project:
 
 ```
+# Using the Chainy CLI
 chainy install common
+
+# Using NPM
+npm install --save chainy-bundle-common
 ```
 
 
