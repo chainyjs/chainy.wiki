@@ -54,6 +54,10 @@ chainy bundle -o browser.js
 If you're wanting to specify exactly which plugins to install (instead of using any bundles), you can do that too:
 
 ``` bash
+# Using the Chainy CLI
+chainy install set map swap
+
+# Using NPM
 npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
 ```
 
