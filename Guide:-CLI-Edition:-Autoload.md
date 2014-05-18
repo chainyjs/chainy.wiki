@@ -17,13 +17,13 @@ Ensure npm is up to date
 Install chainy with the common plugin bundle to our project
 
 ```
-npm install --save chainy-bundle-common
+npm install --save chainy chainy-bundle-common
 ```
 
-Alternatively, if you're a power-user wanting to manually specify exactly which plugins to install instead of using the bundle, you can do that too:
+Alternatively, if you're a power-user wanting to specify exactly which plugins to install instead of using any bundles, you can do that too:
 
 ``` bash
-npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
+npm install --save chainy-core chainy-plugin-set chainy-plugin-map chainy-plugin-swap
 ```
 
 
@@ -46,10 +46,10 @@ require('chainy').create()
     })
 ```
 
-Alternatively, if you're a power-user wanting to manually specify exactly which installed plugins should be loaded instead of loading them automatically, you can do that too:
+Alternatively, if you're a power-user wanting to specify exactly which installed plugins should be loaded instead of loading them automatically, you can do that too:
 
 ``` bash
-require('chainy').subclass({requireInstalled: false}).require('set', 'map', 'swap').create()
+require('chainy-core').subclass().require('set', 'map', 'swap').create()
 ```
 
 
@@ -59,7 +59,7 @@ You can create a browserify bundle using:
 
 ```
 npm install -g browserify
-browserify -r chainy chainy-plugin-set chainy-plugin-map chainy-plugin-swap -o browser.js
+browserify -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
 ```
 
 If that's too much for you, you can use the Chainy CLI to do the same thing:
