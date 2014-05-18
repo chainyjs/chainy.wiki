@@ -3,7 +3,13 @@
 - [x] Get it awesome
 - [x] Get it working
 - [x] Figure out extension API
+- [x] Prevent base prototypes from being extended
 - [ ] Have `Chainy.prototype.create()` keep the parent's extensions
+- [ ] Create the Chainy CLI
+  - [ ] Figure out whether to publish `chainy-autoload`, or `chainy-core`
+
+Optionals:
+
 - [ ] Create a `fork` and `upstream` extension
 - [ ] Allow `require({set: require('chainy-my-awesome-better-setter')})` or the like, may not be needed as `addExtension('set', require('chainy-my-awesome-better-setter'))` could be used
 
