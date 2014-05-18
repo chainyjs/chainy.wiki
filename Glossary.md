@@ -3,8 +3,8 @@
   - `utility` added to the chain's `this`
   - `custom` does whatever it wants to the chain
 
-- A `package` is an npm package
+- A `package` is an npm package, they can be published to the npm registry
 
-- A `plugin` is an `extension` that was turned into a `package`, plugins can installed and required
+- A `plugin` is an `extension` that was turned into a `package`, they can installed and required
 
-- A `bundle` is a package containing a collection of `plugins`, bundles can be installed _but not required_
+- A `bundle` is a package containing a collection of `plugins`, they can be installed _but not required_
