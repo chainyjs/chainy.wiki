@@ -42,17 +42,9 @@ require('chainy').create()
 
 ## Using Chainy on the Client-Side
 
-You can create a browserify bundle using:
+You can create a browserify bundle of chainy and all the installed plugins using the Chainy CLI that we installed earlier and the `bundle` command:
 
 ```
-npm install -g browserify
-browserify -r chainy -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
-```
-
-If that's too much for you, you can use the Chainy CLI to do the same thing:
-
-```
-npm install -g chainy
 chainy bundle -o browser.js
 ```
 
@@ -65,8 +57,15 @@ If you're wanting to specify exactly which plugins to install (instead of using 
 npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
 ```
 
-If you're wanting to specify exactly which installed plugins should be loaded (instead of loading all the installed plugins automatically), you can do that too:
+If you're wanting to specify exactly which installed plugins should be loaded (instead of automatically loading all the installed plugins), you can do that too:
 
 ``` bash
 require('chainy-core').subclass().require('set', 'map', 'swap').create()
+```
+
+If you're wanting to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too:
+
+```
+npm install -g browserify
+browserify -r chainy-core -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
 ```
