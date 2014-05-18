@@ -7,7 +7,7 @@ mkdir my-chainy-project
 cd my-chainy-project
 ```
 
-Install the Chainy CLI (optional):
+Install the Chainy CLI:
 
 ``` bash
 npm install -g chainy
