@@ -5,3 +5,4 @@
 - [Available CLI Commands](https://github.com/chainyjs/chainy/wiki/Guide:-Using-the-CLI:-Commands)
 - [[Showcase]]
   - [[Showcase Wishlist]]
+- [[Roadmap]]
