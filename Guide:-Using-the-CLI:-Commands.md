@@ -5,4 +5,5 @@ The Chainy CLI provides the following commands:
   - if there is a conflict, or you want to avoid the speed penalty for this double try, then using the more specific `install-plugin` and `install-bundle` commands
 - `chainy browserify [args for browserify]` <br/> browserifies your installed chainy plugins
 - `chainy [create-]bundle <pluginOrBundleName...>` <br/> scaffolds a new chainy bundle with the mentioned plugins/bundles
+  - this will use yeoman for the scaffolding
 - `chainy [create-]plugin` <br/> scaffolds a new chainy plugin
