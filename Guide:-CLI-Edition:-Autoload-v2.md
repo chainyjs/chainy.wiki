@@ -60,13 +60,13 @@ chainy bundle -o browser.js
 
 ## Power Users
 
-If you're wanting to specify exactly which plugins to install instead of using any bundles, you can do that too:
+If you're wanting to specify exactly which plugins to install (instead of using any bundles), you can do that too:
 
 ``` bash
 npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
 ```
 
-If you're wanting to specify exactly which installed plugins should be loaded, you can do that too:
+If you're wanting to specify exactly which installed plugins should be loaded (instead of loading all the installed plugins automatically), you can do that too:
 
 ``` bash
 require('chainy-core').subclass().require('set', 'map', 'swap').create()
