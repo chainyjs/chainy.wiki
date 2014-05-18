@@ -14,6 +14,7 @@ Essentials:
 
 Optionals:
 
+- [ ] Create a website
 - [ ] Create a `fork` and `upstream` extension
 - [ ] Allow `require({set: require('chainy-my-awesome-better-setter')})` or the like, may not be needed as `addExtension('set', require('chainy-my-awesome-better-setter'))` could be used
 
