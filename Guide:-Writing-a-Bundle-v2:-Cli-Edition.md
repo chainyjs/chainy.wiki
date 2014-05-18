@@ -13,7 +13,7 @@ Then use the Chainy CLI to create our bundle for the `set`, `map`, and `swap` pl
 chainy create-bundle set map swap
 ```
 
-Then publish your bundle:
+Then publish your bundle to the npm registry:
 
 ``` bash
 npm publish
