@@ -12,6 +12,7 @@ Essentials:
 - [ ] Rip out plugins from main repo
 - [ ] Create the Chainy CLI
   - [ ] Figure out whether to publish `chainy-autoload`, or `chainy-core`
+  - [ ] Figure out if the overhead of having the CLI inside `chainy` is worth it, as the CLI will be installed for every module, when it doesn't have to be. Perhaps best to publish `chainy-cli`, that then exposes `chainy`
 - [ ] Finish the documentation
 
 Optionals:
