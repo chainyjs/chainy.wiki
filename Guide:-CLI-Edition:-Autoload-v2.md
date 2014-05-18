@@ -15,7 +15,7 @@ npm install -g chainy
 
 Install chainy and some common plugins to our project:
 
-```
+``` bash
 # Using the Chainy CLI
 chainy install common
 
