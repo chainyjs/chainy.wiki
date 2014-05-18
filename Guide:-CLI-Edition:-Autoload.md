@@ -1,24 +1,24 @@
 ## Installation
 
-1. Create your project if you haven't already done so
+Create your project if you haven't already done so
 
-  ``` bash
-  mkdir my-chainy-project
-  cd my-chainy-project
-  npm init
-  ```
+``` bash
+mkdir my-chainy-project
+cd my-chainy-project
+npm init
+```
 
-1. Ensure npm is up to date
+Ensure npm is up to date
 
-  ``` bash
-  [sudo] npm update -g npm
-  ```
+``` bash
+[sudo] npm update -g npm
+```
 
-1. Install chainy and a bundle of common plugins
+Install the common plugin bundle for chainy (will also install chainy for us)
 
-   ```
-   npm install --save chainy-bundle-common
-   ```
+```
+npm install --save chainy-bundle-common
+```
 
 ## Use Chainy
 
