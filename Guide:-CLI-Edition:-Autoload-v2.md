@@ -51,7 +51,7 @@ chainy bundle -o browser.js
 
 ## Power Users
 
-If you'd prefer to specify exactly which plugins to install (instead of using any bundles), you can do that too:
+If you'd prefer to specify exactly which plugins to install (instead of using any bundles), you can do that too (note this should just be part of the normal guide, as this will be intuitively know if we get them install a non-bundled plugin):
 
 ``` bash
 chainy install set map swap
