@@ -62,7 +62,7 @@ If you'd prefer to use npm directly to install plugins and bundles (instead of u
 ``` bash
 npm install --save chainy-bundle-common
 npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
-``
+```
 
 If you'd prefer to specify exactly which installed plugins should be loaded (instead of automatically loading all the installed plugins), you can do that too:
 
