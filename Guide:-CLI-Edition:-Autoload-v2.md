@@ -10,7 +10,7 @@ cd my-chainy-project
 Install the Chainy CLI to make installing plugins and bundles way easier:
 
 ``` bash
-[sudo] npm install -g chainy
+npm install -g chainy
 ```
 
 Use the Chainy CLI to install chainy and the common plugin bundle to our project
@@ -52,6 +52,7 @@ browserify -r chainy -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-
 If that's too much for you, you can use the Chainy CLI to do the same thing:
 
 ```
+npm install -g chainy
 chainy bundle -o browser.js
 ```
 
