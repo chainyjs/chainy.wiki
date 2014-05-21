@@ -13,6 +13,19 @@ Then use the Chainy CLI to scaffold the structure of your plugin (it will ask yo
 chainy create-plugin
 ```
 
+Until the chainy CLI is done, instead use the following, updating the values of the downloaded files to your needs;
+
+``` bash
+rm .gitignore; wget https://raw.github.com/chainy-plugins/set/master/.gitignore
+rm .npmignore; wget https://raw.github.com/chainy-plugins/set/master/.npmignore
+rm .travis.yml; wget https://raw.github.com/chainy-plugins/set/master/.travis.yml
+rm Cakefile; wget https://raw.github.com/chainy-plugins/set/master/Cakefile
+rm LICENSE.md; wget https://raw.github.com/chainy-plugins/set/master/LICENSE.md
+rm CONTRIBUTING.md; wget https://raw.github.com/chainy-plugins/set/master/CONTRIBUTING.md
+rm HISTORY.md; wget https://raw.github.com/chainy-plugins/set/master/HISTORY.md
+rm README.md; wget https://raw.github.com/chainy-plugins/set/master/README.md
+rm package.json; wget https://raw.github.com/chainy-plugins/set/master/package.json
+```
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
 ``` javascript
