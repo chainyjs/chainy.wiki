@@ -65,6 +65,7 @@ These are not yet documented.
 ## Tips for writing extensions
 
 1. Keep the API as concise as possible, if you can utilise other extensions, then do it
+1. Plugin names can only contain lowercase letters, as anything else would be confusing to the user about which naming format to use, hot to use it, and it could possibly cause plugin naming conflicts
 
 
 ## How Extensions Work
