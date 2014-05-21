@@ -7,6 +7,12 @@ mkdir my-chainy-project
 cd my-chainy-project
 ```
 
+Note: Chainy CLI is not yet done, do:
+
+```
+npm install --save chainy chainy-bundle-common
+```
+
 Install the Chainy CLI:
 
 ``` bash
