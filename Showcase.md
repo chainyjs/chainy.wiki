@@ -30,7 +30,7 @@ require('chainy-core').create().require('set feed flatten count uniq hasfield ma
 	})
 
 	// Lets remove any profiles that don't have a location sepcified
-	.hasField('location').count()
+	.hasfield('location').count()
 
 	// With the location, geocode it, and set the result to the coordinates field
 	.map(function(user, complete){
@@ -45,7 +45,7 @@ require('chainy-core').create().require('set feed flatten count uniq hasfield ma
 	})
 
 	// Remove any users where geocoding failed
-	.hasField('coordinates').count()
+	.hasfield('coordinates').count()
 
 	// Convert the user profiles into geojson entries
 	.map(function(user){
