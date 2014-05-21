@@ -3,16 +3,16 @@ A place to showcase the cool chains you've put together
 ### Geojson your github community
 
 ``` javascript
-// chainy install set feed flatten count uniq hasField map geocode swap pipe log
-require('chainy').create()
+require('chainy-core').create().require('set feed flatten count uniq hasField map geocode swap pipe log')
 	// Specifiy the github organisations to fetch members for
-	.set(['bevry','browserstate','ideashare','interconnectapp','docpad'])
+	.set(['bevry', 'browserstate', 'ideashare', 'interconnectapp', 'docpad'])
 
 	// Fetch the public members for the organisations
 	.map(function(org, complete){
 		this.create()
-			.feed("https://api.github.com/orgs/"+org+"/public_members")
-			.done(complete);
+			.set("https://api.github.com/orgs/"+org+"/public_members")
+			.feed()
+			.done(complete)
 	})
 
 	// Merge the results of each organisation together into one flat array
@@ -24,8 +24,9 @@ require('chainy').create()
 	// Now lets replace the shallow member details with their full github profile details via the profile api
 	.map(function(user, complete){
 		this.create()
-			.feed(user.url)
-			.done(complete);
+			.set(user.url)
+			.feed()
+			.done(complete)
 	})
 
 	// Lets remove any profiles that don't have a location sepcified
@@ -93,13 +94,13 @@ require('chainy').create()
 
 ``` javascript
 // Fetch the cwd's branches, and convert them into an array
-// chainy install exec swap log
-require('chainy').create()
-    .exec('git branch --no-color')
-    .swap(function(value){
-        return value.replace('*', '').replace(/ |^\s+|\s+$/g, '').split('\n');
-    })
-    .log();
+require('chainy').create().require('set exec swap log')
+	.set('git branch --no-color')
+	.exec()
+	.swap(function(value){
+		return value.replace('*', '').replace(/ |^\s+|\s+$/g, '').split('\n');
+	})
+	.log();
 ```
 
 
@@ -107,9 +108,9 @@ require('chainy').create()
 
 ``` javascript
 // Fetch the cwd's branches, and delete each of them except master from the git remote
-// chainy install exec swap each done
-require('chainy').create()
-	.exec('git branch --no-color')
+require('chainy').create().require('set exec swap each')
+	.set('git branch --no-color')
+	.exec()
 	.swap(function(value){
 		return value.replace('*', '').replace(/ /g, '').split('\n').filter(function(value){
 			if ( value === 'master' )  return false;
