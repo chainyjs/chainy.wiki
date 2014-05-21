@@ -26,6 +26,17 @@ rm HISTORY.md; wget https://raw.github.com/chainy-plugins/set/master/HISTORY.md
 rm README.md; wget https://raw.github.com/chainy-plugins/set/master/README.md
 rm package.json; wget https://raw.github.com/chainy-plugins/set/master/package.json
 ```
+
+Applicable `package.json` keywords:
+
+- `chainy-action` for action extension types
+- `chainy-utility` for utility extension types
+- `chainy-custom` for custom extension types
+- `chainy-setter` for extensions that set the chain's data
+- `chainy-modifier` for extensions that modify the chain's data
+- `chainy-extension` for all extension types
+- `chainy-addon` for both chainy plugins and bundles
+
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
 ``` javascript
