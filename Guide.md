@@ -48,10 +48,6 @@ require('chainy').create().require('log')
 Actions can accept as many or as little arguments as they want, however a completion callback must be used if any of the arguments are optional.
 
 
-### Tips for writing extensions
-
-1. Keep the API as concise as possible, if you can utilise other extensions, then do it
-
 
 ### Utility Extensions
 
@@ -64,6 +60,11 @@ See the `progress` plugin for an example of a utility extension that listens to 
 
 These are not yet documented.
 
+
+
+## Tips for writing extensions
+
+1. Keep the API as concise as possible, if you can utilise other extensions, then do it
 
 
 ## How Extensions Work
