@@ -36,6 +36,7 @@ Applicable `package.json` keywords:
 - `chainy-modifier` for extensions that modify the chain's data
 - `chainy-extension` for all extension types
 - `chainy-addon` for both chainy plugins and bundles
+- `chainy` for anything relating to chainy
 
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
