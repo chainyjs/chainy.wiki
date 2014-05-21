@@ -16,15 +16,15 @@ chainy create-plugin
 Until the chainy CLI is done, instead use the following, updating the values of the downloaded files to your needs;
 
 ``` bash
-rm .gitignore; wget https://raw.github.com/chainy-plugins/set/master/.gitignore
-rm .npmignore; wget https://raw.github.com/chainy-plugins/set/master/.npmignore
-rm .travis.yml; wget https://raw.github.com/chainy-plugins/set/master/.travis.yml
-rm Cakefile; wget https://raw.github.com/chainy-plugins/set/master/Cakefile
-rm LICENSE.md; wget https://raw.github.com/chainy-plugins/set/master/LICENSE.md
-rm CONTRIBUTING.md; wget https://raw.github.com/chainy-plugins/set/master/CONTRIBUTING.md
-rm HISTORY.md; wget https://raw.github.com/chainy-plugins/set/master/HISTORY.md
-rm README.md; wget https://raw.github.com/chainy-plugins/set/master/README.md
-rm package.json; wget https://raw.github.com/chainy-plugins/set/master/package.json
+rm .gitignore; wget https://raw.github.com/chainy-plugins/map/master/.gitignore
+rm .npmignore; wget https://raw.github.com/chainy-plugins/map/master/.npmignore
+rm .travis.yml; wget https://raw.github.com/chainy-plugins/map/master/.travis.yml
+rm Cakefile; wget https://raw.github.com/chainy-plugins/map/master/Cakefile
+rm LICENSE.md; wget https://raw.github.com/chainy-plugins/map/master/LICENSE.md
+rm CONTRIBUTING.md; wget https://raw.github.com/chainy-plugins/map/master/CONTRIBUTING.md
+rm HISTORY.md; wget https://raw.github.com/chainy-plugins/map/master/HISTORY.md
+rm README.md; wget https://raw.github.com/chainy-plugins/map/master/README.md
+rm package.json; wget https://raw.github.com/chainy-plugins/map/master/package.json
 git init
 git add .gitignore .npmignore .travis.yml CONTRIBUTING.md Cakefile HISTORY.md LICENSE.md README.md lib package.json test
 git remote add origin https://github.com/chainy-plugins/YOURPLUGIN.git
