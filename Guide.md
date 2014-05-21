@@ -48,6 +48,11 @@ require('chainy').create().require('log')
 Actions can accept as many or as little arguments as they want, however a completion callback must be used if any of the arguments are optional.
 
 
+### Tips for writing extensions
+
+1. Keep the API as concise as possible, if you can utilise other extensions, then do it
+
+
 ### Utility Extensions
 
 Utility extensions are for when you want to interact with the chainy instance rather than with it's data. It's useful for extensions like progress bars and debug helpers that listen to the progress of the actions and output data as they complete.
