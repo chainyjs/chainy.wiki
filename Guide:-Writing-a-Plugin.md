@@ -25,6 +25,9 @@ rm CONTRIBUTING.md; wget https://raw.github.com/chainy-plugins/set/master/CONTRI
 rm HISTORY.md; wget https://raw.github.com/chainy-plugins/set/master/HISTORY.md
 rm README.md; wget https://raw.github.com/chainy-plugins/set/master/README.md
 rm package.json; wget https://raw.github.com/chainy-plugins/set/master/package.json
+git init
+git add .gitignore .npmignore .travis.yml CONTRIBUTING.md Cakefile HISTORY.md LICENSE.md README.md lib package.json test
+git remote add origin https://github.com/chainy-plugins/YOURPLUGIN.git
 ```
 
 Applicable `package.json` keywords:
