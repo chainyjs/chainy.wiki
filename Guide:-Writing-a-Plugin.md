@@ -26,6 +26,8 @@ rm HISTORY.md; wget https://raw.github.com/chainy-plugins/map/master/HISTORY.md
 rm README.md; wget https://raw.github.com/chainy-plugins/map/master/README.md
 rm package.json; wget https://raw.github.com/chainy-plugins/map/master/package.json
 mkdir -p lib test
+mv *-test.js test
+mv *.js lib
 git init
 git add .gitignore .npmignore .travis.yml CONTRIBUTING.md Cakefile HISTORY.md LICENSE.md README.md lib package.json test
 git remote add origin https://github.com/chainy-plugins/YOURPLUGIN.git
