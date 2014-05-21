@@ -3,7 +3,7 @@ A place to showcase the cool chains you've put together
 ### Geojson your github community
 
 ``` javascript
-require('chainy-core').create().require('set feed flatten count uniq hasField map geocode swap pipe log')
+require('chainy-core').create().require('set feed flatten count uniq hasfield map geocode swap pipe log')
 	// Specifiy the github organisations to fetch members for
 	.set(['bevry', 'browserstate', 'ideashare', 'interconnectapp', 'docpad'])
 
