@@ -17,12 +17,12 @@ The following defines an action extension that sets the chain's data with the pa
 
 ``` javascript
 require('chainy').create().require('log')
-    .addExtension('set', 'action', function(data){
-	this.data = data
-    })
-    .log()  // null
-    .set('some data')
-    .log()  // some data
+	.addExtension('set', 'action', function(data){
+		this.data = data
+	})
+	.log()  // null
+	.set('some data')
+	.log()  // some data
 ```
 
 Actions can accept an optional completion callback argument as the last argument. It doesn't have to be named in any special way, the only condition is that it isn't provided by the user when they call your action, as it is something we inject ourselves.
@@ -33,16 +33,16 @@ The following defines an action extension that uses a completion callback to set
 
 ``` javascript
 require('chainy').create().require('log')
-    .addExtension('set', 'action', function(data, next){
-        var chain = this;
-	setTimeout(function(){
-            chain.data = data
-            return next()
-        }, 1000*10)
-    })
-    .log()  // null
-    .set('some data')
-    .log()  // some data
+	.addExtension('set', 'action', function(data, next){
+		var chain = this;
+		setTimeout(function(){
+			chain.data = data
+			return next()
+		}, 1000*10)
+	})
+	.log()  // null
+	.set('some data')
+	.log()  // some data
 ```
 
 Actions can accept as many or as little arguments as they want, however a completion callback must be used if any of the arguments are optional.
