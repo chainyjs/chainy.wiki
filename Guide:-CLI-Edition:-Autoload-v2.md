@@ -43,8 +43,11 @@ require('chainy').create().require('autoload')
         if (err)  throw err
         console.log('result:', result)  // result: SOME DATA!
     })
+```
 
-// You can also use the map and swap plugins asynchronously
+You can also use the map and swap plugins asynchronously:
+
+``` javascript
 require('chainy').create().require('autoload')
     .set(['some', 'data'])
     .map(function(item, next){
