@@ -31,7 +31,6 @@ chainy install common
 The following will autoload our installed plugins, using them to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
-// Synchronously
 require('chainy').create().require('autoload')
     .set(['some', 'data'])
     .map(function(item){
