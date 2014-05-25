@@ -31,7 +31,7 @@ chainy install common
 The following will autoload our installed plugins, using them to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
-require('chainy').create().require('autoload')
+require('chainy').create().require('set map swap')
     .set(['some', 'data'])
     .map(function(item){
         return item.toUpperCase()
@@ -48,7 +48,7 @@ require('chainy').create().require('autoload')
 You can also use the map and swap plugins asynchronously:
 
 ``` javascript
-require('chainy').create().require('autoload')
+require('chainy').create().require('set map swap')
     .set(['some', 'data'])
     .map(function(item, next){
         return next(null, item.toUpperCase())
