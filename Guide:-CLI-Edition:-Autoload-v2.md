@@ -36,8 +36,8 @@ require('chainy').create().require('autoload')
     .map(function(item){
         return item.toUpperCase()
     })
-    .swap(function(item){
-        return item.join(' ')
+    .swap(function(data){
+        return data.join(' ')
     })
     .done(function(err, result){
         if (err)  throw err
@@ -53,8 +53,8 @@ require('chainy').create().require('autoload')
     .map(function(item, next){
         return next(null, item.toUpperCase())
     })
-    .swap(function(item, next){
-        return next(null, item.join(' ')+'!')
+    .swap(function(data, next){
+        return next(null, data.join(' ')+'!')
     })
     .done(function(err, result){
         if (err)  throw err
