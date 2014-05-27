@@ -28,7 +28,7 @@ Using the Chainy CLI to install chainy and some of the common plugins into our p
 chainy install common
 ```
 
-Bonus: If you're using node 0.11 and above, using `require('chainy').create().require(...)` will install any missing plugins automatically for you.
+Bonus: If you're using node version 0.11 and above, using `require('chainy').create().require(...)` will install any missing plugins automatically for you.
 
 
 ## Usage
