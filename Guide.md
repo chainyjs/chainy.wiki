@@ -16,42 +16,52 @@ Action extensions are for when you want to perform an action on the data or with
 The following defines an action extension that sets the chain's data with the passed argument:
 
 ``` javascript
-require('chainy').create().require('log')
-	.addExtension('set', 'action', function(data){
-		this.data = data
+require('chainy').create()
+	.addExtension('mylog', 'action', function(currentValue){
+		console.log(currentValue)
 	})
-	.log()  // null
-	.set('some data')
-	.log()  // some data
+	.addExtension('myset', 'action', function(currentValue, newValue){
+		return newValue
+	})
+	.mylog()  // null
+	.myset('some data')
+	.mylog()  // some data
 ```
+
+Actions accept the chain's current data as the first argument they receive.
 
 Actions can accept an optional completion callback argument as the last argument. It doesn't have to be named in any special way, the only condition is that it isn't provided by the user when they call your action, as it is something we inject ourselves.
 
-Completion callbacks can accept as many arguments you wish to send them (which can be useful for debugging purposes when combined with the `debug` plugin), but generally they only ever accept a single argument for errors.
+Actions can apply replace the chain's data with something else, by either returning the new data, or by giving the completion callback the new data.
+
+Completion callbacks have the signature `(err, newData)`. If `err` is defined, then the action is considered failed, and the chain will exit immediately, not running any remaining actions. If `newData` is defined, it will replace the chain's data.
 
 The following defines an action extension that uses a completion callback to set the chain's data after 10 seconds:
 
 ``` javascript
-require('chainy').create().require('log')
-	.addExtension('set', 'action', function(data, next){
-		var chain = this;
+require('chainy').create()
+	.addExtension('mylog', 'action', function(currentValue){
+		console.log(currentValue)
+	})
+	.addExtension('myset', 'action', function(currentValue, newValue, next){
 		setTimeout(function(){
-			chain.data = data
-			return next()
+			return next(null, newValue)
 		}, 1000*10)
 	})
-	.log()  // null
-	.set('some data')
-	.log()  // some data
+	.mylog()  // null
+	.myset('some data')
+	.mylog()  // some data
 ```
 
-Actions can accept as many or as little arguments as they want, however a completion callback must be used if any of the arguments are optional.
+Actions can accept as many or as little user arguments as they want, however a completion callback must be used if any of the arguments are optional.
+
+In the above example, `mylog` accepts no user arguments, only the single `currentValue` argument that Chainy automatically provides to all actions. Whereas `myset` accepts the user argument `newValue` which is set to `'some data'` in our example.
 
 
 
 ### Utility Extensions
 
-Utility extensions are for when you want to interact with the chainy instance rather than with it's data. It's useful for extensions like progress bars and debug helpers that listen to the progress of the actions and output data as they complete.
+Utility extensions are for when you want to interact with the chainy instance rather than with its data. It's useful for extensions like progress bars and debug helpers that listen to the progress of the actions and output data as they complete.
 
 See the `progress` plugin for an example of a utility extension that listens to ...
 
