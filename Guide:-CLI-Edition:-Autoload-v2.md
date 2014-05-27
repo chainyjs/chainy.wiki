@@ -73,7 +73,7 @@ require('chainy').create().require('map')
 
 You can create a browserify bundle of chainy including all the installed plugins, using the `browserify` command of the Chainy CLI like so:
 
-```
+``` bash
 chainy browserify -o browser.js
 ```
 
@@ -95,13 +95,19 @@ npm install --save chainy-plugin-map
 
 If you'd prefer to specify exactly which installed plugins should be loaded (instead of automatically loading and installing plugins), you can do that too by requiring `chainy-core` instead of `chainy`:
 
-``` bash
+``` javascript
 require('chainy-core').subclass().require('map').create()
 ```
 
 If you'd prefer to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too by using browserify directly and manually specifying the plugins to require:
 
-```
+``` bash
 npm install -g browserify
 browserify -r chainy-plugin-map -o browser.js
+```
+
+If you'd prefer to define the naming of your included plugins yourself, rather than having them tied directly to the plugin's name, you can do that too:
+
+``` javascript
+require('chainy').create().addExtension('mapwithcustomname', require('chainy-plugin-map'))
 ```
