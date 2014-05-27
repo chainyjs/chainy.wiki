@@ -33,7 +33,7 @@ chainy install common
 
 ## Usage
 
-The following uses the builtin actions `set`, `action` and `done`, as well as the plugin action `map`, to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
+The following uses the built-in actions `set`, `action` and `done`, as well as the plugin action `map`, to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
 require('chainy').create().require('map')
