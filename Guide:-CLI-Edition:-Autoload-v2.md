@@ -109,7 +109,8 @@ browserify -r chainy-plugin-map -o browser.js
 If you'd prefer to define the naming of your included plugins yourself, rather than having them tied directly to the plugin's name, you can do that too:
 
 ``` javascript
-require('chainy').create().addExtension('mapwithcustomname', require('chainy-plugin-map'))
+require('chainy').create()
+    .addExtension('mapwithcustomname', require('chainy-plugin-map'))
     // ...
     .mapwithcustomname(...)
     // ...
@@ -118,7 +119,8 @@ require('chainy').create().addExtension('mapwithcustomname', require('chainy-plu
 This custom name ability is useful for when you want to use your super awesome plugin with the same name as another very commonly named plugin:
 
 ``` javascript
-require('chainy').create().addExtension('map', require('chainy-plugin-myawesomemap'))
+require('chainy').create()
+    .addExtension('map', require('chainy-plugin-myawesomemap'))
     // ...
     .map(...)
     // ...
