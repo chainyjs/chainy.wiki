@@ -1,4 +1,4 @@
-## Installation
+## Preparation
 
 Create your project if you haven't already done so:
 
@@ -7,11 +7,14 @@ mkdir my-chainy-project
 cd my-chainy-project
 ```
 
-Note: Chainy CLI is not yet done, do:
+Initialize your project with a `package.json` file if you haven't already done so:
 
+``` bash
+npm init
 ```
-npm install --save chainy chainy-bundle-common
-```
+
+
+## Installation
 
 Install the Chainy CLI:
 
@@ -19,24 +22,26 @@ Install the Chainy CLI:
 npm install -g chainy-cli
 ```
 
-Using the Chainy CLI to install chainy and some common plugins to our project:
+Using the Chainy CLI to install chainy and some of the common plugins into our project:
 
 ``` bash
 chainy install common
 ```
 
+Bonus: If you're using node 0.11 and above, using `require('chainy').create().require(...)` will install any missing plugins automatically for you.
 
-## Use Chainy
 
-The following will autoload our installed plugins, using them to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
+## Usage
+
+The following uses the `set` and `action` actions, and the `map` action plugin, to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
-require('chainy').create().require('set map swap')
+require('chainy').create().require('map')
     .set(['some', 'data'])
     .map(function(item){
         return item.toUpperCase()
     })
-    .swap(function(data){
+    .action(function(data){
         return data.join(' ')
     })
     .done(function(err, result){
@@ -45,15 +50,15 @@ require('chainy').create().require('set map swap')
     })
 ```
 
-You can also use the map and swap plugins asynchronously:
+You can also use the `map` and `action` actions asynchronously:
 
 ``` javascript
-require('chainy').create().require('set map swap')
+require('chainy').create().require('map')
     .set(['some', 'data'])
     .map(function(item, next){
         return next(null, item.toUpperCase())
     })
-    .swap(function(data, next){
+    .action(function(data, next){
         return next(null, data.join(' ')+'!')
     })
     .done(function(err, result){
@@ -63,9 +68,10 @@ require('chainy').create().require('set map swap')
 ```
 
 
+
 ## Use Chainy on the Client-Side
 
-You can create a browserify bundle of chainy and all the installed plugins using the Chainy CLI that we installed earlier and the `bundle` command:
+You can create a browserify bundle of chainy including all the installed plugins, using the `browserify` command of the Chainy CLI like so:
 
 ```
 chainy browserify -o browser.js
@@ -77,25 +83,25 @@ chainy browserify -o browser.js
 If you'd prefer to specify exactly which plugins to install (instead of using any bundles), you can do that too (note this should just be part of the normal guide, as this will be intuitively know if we get them install a non-bundled plugin):
 
 ``` bash
-chainy install set map swap
+chainy install-plugin map
 ```
 
 If you'd prefer to use npm directly to install plugins and bundles (instead of using the Chainy CLI), you can do that too:
 
 ``` bash
 npm install --save chainy-bundle-common
-npm install --save chainy-plugin-set chainy-plugin-map chainy-plugin-swap
+npm install --save chainy-plugin-map
 ```
 
-If you'd prefer to specify exactly which installed plugins should be loaded (instead of automatically loading all the installed plugins), you can do that too:
+If you'd prefer to specify exactly which installed plugins should be loaded (instead of automatically loading and installing plugins), you can do that too by requiring `chainy-core` instead of `chainy`:
 
 ``` bash
-require('chainy-core').subclass().require('set', 'map', 'swap').create()
+require('chainy-core').subclass().require('map').create()
 ```
 
-If you'd prefer to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too:
+If you'd prefer to specify exactly which installed plugins should be bundled with browserify (instead of automatically bundling all the installed plugins), you can do that too by using browserify directly and manually specifying the plugins to require:
 
 ```
 npm install -g browserify
-browserify -r chainy-plugin-set -r chainy-plugin-map -r chainy-plugin-swap -o browser.js
+browserify -r chainy-plugin-map -o browser.js
 ```
