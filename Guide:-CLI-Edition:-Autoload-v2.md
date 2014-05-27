@@ -50,7 +50,7 @@ require('chainy').create().require('map')
     })
 ```
 
-You can also use the `map` and `action` actions asynchronously:
+You can also use `map` and `action` asynchronously:
 
 ``` javascript
 require('chainy').create().require('map')
