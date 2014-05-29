@@ -38,15 +38,15 @@ The following uses the built-in actions `set`, `action` and `done`, as well as t
 ``` javascript
 require('chainy').create().require('map')
     .set(['some', 'data'])
-    .map(function(item){
-        return item.toUpperCase()
+    .map(function(itemValue){
+        return itemValue.toUpperCase()
     })
-    .action(function(data){
-        return data.join(' ')
+    .action(function(currentChainValue){
+        return currentChainValue.join(' ')
     })
-    .done(function(err, result){
+    .done(function(err, resultChainValue){
         if (err)  throw err
-        console.log('result:', result)  // result: SOME DATA!
+        console.log('result:', resultChainValue)  // result: SOME DATA!
     })
 ```
 
@@ -55,15 +55,15 @@ You can also use `map` and `action` asynchronously:
 ``` javascript
 require('chainy').create().require('map')
     .set(['some', 'data'])
-    .map(function(item, next){
-        return next(null, item.toUpperCase())
+    .map(function(itemValue, next){
+        return next(null, itemValue.toUpperCase())
     })
-    .action(function(data, next){
-        return next(null, data.join(' ')+'!')
+    .action(function(currentChainValue, next){
+        return next(null, currentChainValue.join(' ')+'!')
     })
-    .done(function(err, result){
+    .done(function(err, resultChainValue){
         if (err)  throw err
-        console.log('result:', result)  // result: SOME DATA!
+        console.log('result:', resultChainValue)  // result: SOME DATA!
     })
 ```
 
