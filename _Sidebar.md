@@ -1,9 +1,9 @@
 - [[Home]]
-- [Quick Start](https://github.com/chainyjs/chainy/wiki/Guide:-CLI-Edition:-Autoload-v2)
-- [Mastering Extensions](https://github.com/chainyjs/chainy/wiki/Guide)
-- [Publishing Plugins](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Plugin)
-- [Publishing Bundles](https://github.com/chainyjs/chainy/wiki/Guide:-Writing-a-Bundle-v2:-Cli-Edition)
-- [Available CLI Commands](https://github.com/chainyjs/chainy/wiki/Guide:-Using-the-CLI:-Commands)
+- [Quick Start](https://github.com/chainyjs/chainy/wiki/Overview)
+- [Mastering Extensions](https://github.com/chainyjs/chainy/wiki/Extensions)
+- [Publishing Plugins](https://github.com/chainyjs/chainy/wiki/Plugins)
+- [Publishing Bundles](https://github.com/chainyjs/chainy/wiki/Bundles)
+- [Available CLI Commands](https://github.com/chainyjs/chainy/wiki/CLI)
 - [[Showcase]]
   - [[Showcase Wishlist]]
 - [[Roadmap]]
