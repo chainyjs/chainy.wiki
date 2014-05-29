@@ -47,13 +47,13 @@ Applicable `package.json` keywords:
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
 ``` javascript
-// something that uses the `addExtension` API call to define an action extension called `set`
+// uses the `addExtension` API call to define an action extension called `set`
 require('chainy').create().addExtension('set', 'action', function(currentValue, newValue){
     return newValue
 })
 
-// or even
-// something that uses the `action` API call to execute an unnamed action
+// or even something that looks like this, which
+// uses the `action` API call to execute an unnamed action
 require('chainy').create().action(function(currentValue, newValue){
     return newValue
 })
