@@ -47,16 +47,22 @@ Applicable `package.json` keywords:
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
 ``` javascript
-require('chainy').create().addExtension('set', 'action', function(data){
-    this.data = data
+// something that uses the `addExtension` API call to define an action extension called `set`
+require('chainy').create().addExtension('set', 'action', function(currentValue, newValue){
+    return newValue
+})
+
+// something that uses the `action` API call to execute an unnamed action
+require('chainy').create().action(function(currentValue, newValue){
+    return newValue
 })
 ```
 
 Into something that looks like this:
 
 ``` javascript
-module.exports = function(data){
-    this.data = data
+module.exports = function(currentValue, newValue){
+    return newValue
 }
 module.exports.extensionType = 'action'
 ```
