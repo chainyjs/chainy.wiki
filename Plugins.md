@@ -1,4 +1,8 @@
+## Creating Plugins
+
 If you've created an extension that you love, you can share it with others by making it into a plugin.
+
+### Preparation
 
 First create a new directory for your plugin to live in:
 
@@ -7,12 +11,14 @@ mkdir chainy-plugin-myplugin
 cd chainy-plugin-myplugin
 ```
 
+#### Using the Chainy CLI (not yet done)
 Then use the Chainy CLI to scaffold the structure of your plugin (it will ask you a few questions):
 
 ``` bash
 chainy create-plugin
 ```
 
+#### Using NPM
 Until the chainy CLI is done, instead use the following, updating the values of the downloaded files to your needs;
 
 ``` bash
@@ -33,7 +39,7 @@ git add .gitignore .npmignore .travis.yml CONTRIBUTING.md Cakefile HISTORY.md LI
 git remote add origin https://github.com/chainy-plugins/YOURPLUGIN.git
 ```
 
-Applicable `package.json` keywords:
+Available `package.json` keywords:
 
 - `chainy-action` for action extension types
 - `chainy-utility` for utility extension types
@@ -43,6 +49,9 @@ Applicable `package.json` keywords:
 - `chainy-extension` for all extension types
 - `chainy-addon` for both chainy plugins and bundles
 - `chainy` for anything relating to chainy
+
+
+### Writing your Plugin
 
 Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
 
@@ -68,8 +77,12 @@ module.exports = function(currentValue, newValue){
 module.exports.extensionType = 'action'
 ```
 
+
+### Publishing your Plugin
+
 Then publish your plugin so that it can be installed by yourself and others:
 
 ``` bash
 npm publish
 ```
+
