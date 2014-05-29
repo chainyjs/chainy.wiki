@@ -52,6 +52,7 @@ require('chainy').create().addExtension('set', 'action', function(currentValue, 
     return newValue
 })
 
+// or even
 // something that uses the `action` API call to execute an unnamed action
 require('chainy').create().action(function(currentValue, newValue){
     return newValue
