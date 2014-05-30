@@ -38,6 +38,7 @@ You can create your bundle manually without the Chainy CLI by simply creating a 
   "name": "chainy-bundle-mybundle",
   "keywords": [
     "chainy",
+    "chainy-addon",
     "chainy-bundle"
   ],
   "peerDependencies": {
