@@ -11,45 +11,12 @@ mkdir chainy-plugin-myplugin
 cd chainy-plugin-myplugin
 ```
 
-#### Using the Chainy CLI (not yet done)
+#### Using the Chainy CLI
 Then use the Chainy CLI to scaffold the structure of your plugin (it will ask you a few questions):
 
 ``` bash
 chainy create-plugin
 ```
-
-#### Using NPM
-Until the chainy CLI is done, instead use the following, updating the values of the downloaded files to your needs;
-
-``` bash
-rm .gitignore; wget https://raw.github.com/chainy-plugins/map/master/.gitignore
-rm .npmignore; wget https://raw.github.com/chainy-plugins/map/master/.npmignore
-rm .travis.yml; wget https://raw.github.com/chainy-plugins/map/master/.travis.yml
-rm Cakefile; wget https://raw.github.com/chainy-plugins/map/master/Cakefile
-rm LICENSE.md; wget https://raw.github.com/chainy-plugins/map/master/LICENSE.md
-rm CONTRIBUTING.md; wget https://raw.github.com/chainy-plugins/map/master/CONTRIBUTING.md
-rm HISTORY.md; wget https://raw.github.com/chainy-plugins/map/master/HISTORY.md
-rm README.md; wget https://raw.github.com/chainy-plugins/map/master/README.md
-rm package.json; wget https://raw.github.com/chainy-plugins/map/master/package.json
-mkdir -p lib test
-mv *-test.js test
-mv *.js lib
-git init
-git add .gitignore .npmignore .travis.yml CONTRIBUTING.md Cakefile HISTORY.md LICENSE.md README.md lib package.json test
-git remote add origin https://github.com/chainy-plugins/YOURPLUGIN.git
-```
-
-Available `package.json` keywords:
-
-- `chainy-action` for action extension types
-- `chainy-utility` for utility extension types
-- `chainy-custom` for custom extension types
-- `chainy-setter` for extensions that set the chain's data
-- `chainy-modifier` for extensions that modify the chain's data
-- `chainy-extension` for all extension types
-- `chainy-addon` for both chainy plugins and bundles
-- `chainy` for anything relating to chainy
-
 
 ### Writing your Plugin
 
