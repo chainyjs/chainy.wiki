@@ -1,3 +1,5 @@
+This page needs for work for Chainy v1.0 release
+
 ## Writing Extensions
 
 There are three extension types in Chainy:
