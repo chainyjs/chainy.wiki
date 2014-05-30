@@ -2,7 +2,7 @@
 
 Bundles are a great way to automatically install plugins you use again and again. For instance if you use the plugins `map` and `log` all the time, you can create a bundle for them, that when installed, will install the bundled plugins.
 
-Bundles can be installed with Chainy CLI using `chainy install-bundle mybundle` or with npm using `npm install --save chainy-bundle-mybundle`
+Bundles can be installed with Chainy CLI using `chainy install-bundle mybundle` or with npm using `npm install --save chainy-bundle-mybundle`.
 
 Bundles operate by specifying the plugins they bundle as [peerDependencies](http://blog.nodejs.org/2013/02/07/peer-dependencies/). The peer dependencies of a package are automatically installed along with the package that defines them. They are perfect for chainy bundes.
 
