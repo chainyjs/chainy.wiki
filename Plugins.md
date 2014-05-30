@@ -12,7 +12,7 @@ cd chainy-plugin-myplugin
 ```
 
 ### Scaffolding
-Then use the Chainy CLI to scaffold the structure of your plugin (it will ask you a few questions):
+Use the Chainy CLI to scaffold the structure of your plugin (it will ask you a few questions):
 
 ``` bash
 chainy create-plugin
@@ -20,7 +20,7 @@ chainy create-plugin
 
 ### Writing your Plugin
 
-Then inside `lib/yourPluginName.js`, convert your extension from something that looks like this:
+Inside `lib/yourPluginName.js` convert your extension from something that looks like this:
 
 ``` javascript
 // uses the `addExtension` API call to define an action extension called `set`
