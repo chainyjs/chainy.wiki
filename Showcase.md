@@ -62,7 +62,7 @@ require('chainy-core').create().require('set feed flatten count uniq hasfield ma
 	})
 
 	// Wrap the user geojson entries into a geojson file
-	.swap(function(data){
+	.action(function(data){
 		return {
 			type: 'FeatureCollection',
 			features: data
@@ -70,7 +70,7 @@ require('chainy-core').create().require('set feed flatten count uniq hasfield ma
 	})
 
 	// Prepare the geojson data for writing by making it pretty
-	.swap(function(data){
+	.action(function(data){
 		return JSON.stringify(data, null, '\t');
 	})
 
@@ -97,7 +97,7 @@ require('chainy-core').create().require('set feed flatten count uniq hasfield ma
 require('chainy').create().require('set exec swap log')
 	.set('git branch --no-color')
 	.exec()
-	.swap(function(value){
+	.action(function(value){
 		return value.replace('*', '').replace(/ |^\s+|\s+$/g, '').split('\n');
 	})
 	.log();
@@ -111,7 +111,7 @@ require('chainy').create().require('set exec swap log')
 require('chainy').create().require('set exec swap each')
 	.set('git branch --no-color')
 	.exec()
-	.swap(function(value){
+	.action(function(value){
 		return value.replace('*', '').replace(/ /g, '').split('\n').filter(function(value){
 			if ( value === 'master' )  return false;
 			return true;
