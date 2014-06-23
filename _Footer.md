@@ -1,4 +1,4 @@
-[Navigation Menu](#wiki-rightbar)
+[Navigate using the sidebar on the right.](#wiki-rightbar)
 
 This wiki content is:
 <br/>Copyright 2014+ [Bevry Pty Ltd](http://bevry.me)
