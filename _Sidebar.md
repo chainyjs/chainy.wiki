@@ -7,7 +7,6 @@
 - [Create Bundles](https://github.com/chainyjs/chainy/wiki/Bundles)
   - [Browse Bundles](http://npmjs.org/keyword/chainy-bundle)
   - [Official Bundles](https://github.com/chainy-bundles/)
-- [CLI Commands](https://github.com/chainyjs/chainy/wiki/CLI)
 - [[Showcase]]
   - [[Showcase Wishlist]]
 - [[Roadmap]]
