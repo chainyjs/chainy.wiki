@@ -1,6 +1,6 @@
 # <a href="https://github.com/bevry/designs/tree/master/chainy" title="Open chainy logo source &amp; license information"><img src="https://raw.githubusercontent.com/bevry/designs/master/chainy/chainy-logo.png" alt="ChainyJS Logo" height="30px"/></a> ChainyJS
 
-Chainy is a chainable data pipeline, it's like jQuery but for data.
+Chainy is a chainable data pipeline for JavaScript, it's like jQuery but for data.
 
 It enables you to create a chain, give it some data, then use functions on the chain to work with the data, just like how jQuery works with DOM elements, except Chainy works with any data type.
 
