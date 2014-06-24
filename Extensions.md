@@ -1,4 +1,3 @@
-This page needs for work for Chainy v1.0 release
 
 ## Writing Extensions
 
@@ -36,7 +35,7 @@ Actions can accept an optional completion callback argument as the last argument
 
 Actions can apply replace the chain's data with something else, by either returning the new data, or by giving the completion callback the new data.
 
-Completion callbacks have the signature `(err, newData)`. If `err` is defined, then the action is considered failed, and the chain will exit immediately, not running any remaining actions. If `newData` is defined, it will replace the chain's data.
+Completion callbacks have the signature `(err, newData)`. If `err` is defined, then the action is considered failed, and the chain will exit immediately, not running any remaining actions. If `newData` is defined, it will replace the chain's data. If multiple data arguments can be supplied, they will be applied to the chain's data as an array.
 
 The following defines an action extension that uses a completion callback to set the chain's data after 10 seconds:
 
@@ -65,98 +64,112 @@ In the above example, `mylog` accepts no user arguments, only the single `curren
 
 Utility extensions are for when you want to interact with the chainy instance rather than with its data. It's useful for extensions like progress bars and debug helpers that listen to the progress of the actions and output data as they complete.
 
-See the `progress` plugin for an example of a utility extension that listens to ...
+<!-- See the `progress` plugin for an example of a utility extension that listens to ... -->
 
 
 ### Custom Extensions
 
-These are not yet documented.
+Custom extensions are for when you want to alter the Chainy class, or inject extensions manually. It's useful for when you want an extension to have a custom name, or would like to load multiple extensions at once, or even to over-ride multiple chainy methods.
+
+See the the `autoinstall` and `autoload` plugins for an example of the custom extension type.
 
 
 
-## Tips for writing extensions
+## Tips for extensions
 
 1. Keep the API as concise as possible, if you can utilise other extensions, then do it
+
 1. Plugin names can only contain lowercase letters, as anything else would be confusing to the user about which naming format to use, hot to use it, and it could possibly cause plugin naming conflicts
 
+1. You can create subclasses of Chainy by using the `.subclass()` method, this allows you to create a sublcass that you can then load plugins on, instead of loading plugins on a chain instance. You can do this via:
 
-## How Extensions Work
+	``` javascript
+	var Chainy = require('chainy').subclass().require('set log')
+	var chainyInstance = Chainy.create().set('some data').log()
+	```
 
-This section may no longer be needed, as the above is newer and may cover the content here.
-
-
-Plugins are injected into the Chainy prototype using the `Chainy.addPlugin(name, method)` method:
-
-- `name` is a string for the key that the plugin is inserted at, e.g. `Chainy.addPlugin('hello', function(){return 'world';})` has the plugin injected at `Chainy.prototype.hello`, making it availably via `chainyInstance.hello()`
-
-- `method` is a synchronous or asynchronous method that you defined that will perform the action of your plugin
+1. If you are exporting a Chainy class, be sure to `.freeze()` it, so that namespace pollution across modules does not occur.
 
 
-You can also use `Chainy.require(arrayOfPlugins)` to require bundled plugins with chainy, or to commonjs require an external plugin with the prefix`chainy-`. For example, running `Chainy.require(['set', 'hello'])` will require the bundled add plugin and the external plugin with the package name `chainy-hello`.
+## Extension Nuances
+
+### Defining Extensions
+
+Extensions are injected into the Chainy prototype using the `Chainy.addExtension(...)` method, which can accept the following argument combinations:
+
+- `(name, type, method, options)`
+- `(method)`, `method.extensionType`, `method.extensionOptions`
+- `({name, type, method, options})`
+
+Essentially, these are all different ways of creating an extension object, which contains:
+
+- `name` - the name for your extension, for action and utility extensions, this will be the location of where your method will be injected
+
+- `method` - the synchronous or asynchronous method for your extension
+
+- `type` - the extension type
+
+- `options` - an object of options applicable to the extension, for now this is only for internal use only
 
 
-To avoid polluting the global Chainy prototype with your plugins, it is recommended that you use `Chainy.extend()` to create a local subclass of chainy that you can inject plugins into safely without polluting the global Chainy prototype:
+## Action Extensions
+
+Action extensions execute in exactly the same way as `.action(method, options)` does. For instance, this action code:
 
 ``` javascript
-var Chainy = require('chainy').extend().require(['set', 'log', 'done']);
+require('chainy')
+	.set([1, 2, 3])
+	.action(function(value, next){
+		this.create().set(value).map(function(item){
+			return value*5;
+		}).done(next)
+	})
+	.log()  // [5, 10, 15]
 ```
 
+Can be converted to this action extension code:
 
-Things to know about creating plugins:
-
-1. The context (what `this` means) of the plugin method is set to the chain that the plugin is executing on:
-
-	``` javascript
-	// when doing the following
-	chainyInstance.hello()
-	// the context of hello's plugin method when executed will be that of `chainyInstance`
-	```
-
-2. The context is important, as your plugin will use it to apply the changes of the data back to the chain:
-
-	``` javascript
-	Chainy.addPlugin('x5', function(){
-		this.data = this.data.map(function(value){
+``` javascript
+require('chainy')
+	.addExtension('x5', 'action', function(value, next){
+		this.create().set(value).map(function(item){
 			return value*5;
-		});
-	});
-	Chainy.create().set([1,2,3]).x5().log() // [5, 10, 15]
-	```
+		}).done(next)
+	})
+	.set([1, 2, 3])
+	.x5()
+	.log()  // [5, 10, 15]
+```
 
-3. You can accept arguments in your plugin:
+The context of the extension's method (what `this` means) is set to the chain that the extension's method was called on. In the above example, `this.create()` creates a sub-chain on the original parent chain. Sub-chains are very useful for performing nested operations.
 
-	``` javascript
-	Chainy.addPlugin('x', function(n){
-		this.data = this.data.map(function(value){
-			return value*n;
-		});
-	});
-	Chainy.create().set([1,2,3]).x(10).log() // [10, 20, 30]
-	```
+Just like with the `.action()` call, you can also accept arguments into your action extension:
 
-4. You can make your plugin asynchronous by accepting an unspecified-by-the-user completion callback as the last argument:
+``` javascript
+require('chainy')
+	.addExtension('x', 'action', function(value, multiplier, next){
+		if ( multiplier == null )  return next(new Error('no multiplier specified'))
+		this.create().set(value).map(function(item){
+			return value*multiplier;
+		}).done(next)
+	})
+	.set([1, 2, 3])
+	.x(10)
+	.log()  // [10, 20, 30]
+```
 
-	``` javascript
-	Chainy.addPlugin('download', function(url, next){
-		var chainyInstance = this;
-		require('request')(url, function(err, response, body){
-			if ( err )  return next(err);
-			chainyInstance.data = body;
-			return next();
-		});
-	});
-	Chainy.create().download('http://some.url').log() // outputs whatever http://some.url pointed to
-	// notice how the user only provides the `url` argument, chainy provides the `next` argument
-	```
+One may wonder how action extensions can execute in order. It's because when you execute an action call, it actually adds the action to a [TaskGroup](https://github.com/bevry/taskgroup) runner (aka a queue), which then executes order with the chain's concurrency (defaults to `1` — aka serial execution — aka one at a time). TaskGroup runners are great because they can also capture errors that occur, and pause all remaining actions, while skipping on over to our done completion callback with the error that occured. This allows our chain to operate safely:
 
-5. Plugin methods aren't fired directly, instead they are fired as tasks in the taskgroup runner of the chain. This allows tasks to be executed serially (one after the other) as well as safe error handling if a task fails (the chain stop executing more tasks and will exit). You can safely handle errors like so:
-
-	``` javascript
-	Chainy.addPlugin('oops', function(){
+``` javascript
+require('chainy').create().require('set')
+	.addExtension('oops', 'action' function(){
 		throw new Error('something went wrong!');
-	});
-	Chainy.create().oops().done(function(err, chainData}){
-		if ( err )  console.log('error:', err.stack or err);
-		console.log('data:', chainData);
-	});
-	```
+	})
+	.set('one')
+	.oops()
+	.set('two')
+	.done(function(err, data}){
+		if ( err )  console.log('error:', err.stack or err)
+		console.log(data)  // one
+	})
+```
