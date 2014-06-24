@@ -44,6 +44,19 @@ module.exports = function(currentValue, newValue){
     return newValue
 }
 module.exports.extensionType = 'action'
+module.exports.extensionOptions = {}  // optional
+```
+
+If you would like to export something else as the top level export and not the extension method, you can do this by exporting an `extension` object instead like so:
+
+``` javascript
+module.exports = 'something else'
+module.exports.extension = {
+    method: function(currentValue, newValue){
+        return newValue
+    },
+    type: 'action'
+}
 ```
 
 
