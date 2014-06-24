@@ -62,9 +62,6 @@ module.exports.extension = {
 
 ### Publishing your Plugin
 
-Then publish your plugin so that it can be installed by yourself and others:
+If you used `chainy create-plugin` to create your plugin, you can use `cake publish` to publish your plugin to the npm registry as well as git tag it among other nifty things.
 
-``` bash
-npm publish
-```
-
+If you didn't use our awesome `chainy create-plugin` command to create your plugin, you can just use the standard `npm publish` call instead.
