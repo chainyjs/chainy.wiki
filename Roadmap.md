@@ -26,6 +26,6 @@ Optionals:
 - [ ] Create a `fork` and `upstream` extension
 
 
-## Roadmap to v2.0
+## v2
 
 There will be hopefully be no v2.0. Chainy will be final at v1.0, with innovations now occurring in plugins.
