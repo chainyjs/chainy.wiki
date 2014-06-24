@@ -1,5 +1,4 @@
-
-## Writing Extensions
+## Extension Types
 
 There are three extension types in Chainy:
 
@@ -91,7 +90,7 @@ See the the `autoinstall` and `autoload` plugins for an example of the custom ex
 1. If you are exporting a Chainy class, be sure to `.freeze()` it, so that namespace pollution across modules does not occur.
 
 
-## Extension Nuances
+## Extension Details
 
 ### Defining Extensions
 
@@ -112,7 +111,7 @@ Essentially, these are all different ways of creating an extension object, which
 - `options` - an object of options applicable to the extension, for now this is only for internal use only
 
 
-## Action Extensions
+### Operation of Actions
 
 Action extensions execute in exactly the same way as `.action(method, options)` does. For instance, this action code:
 
