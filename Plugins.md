@@ -23,16 +23,18 @@ chainy create-plugin
 Inside `lib/yourPluginName.js` convert your extension from something that looks like this:
 
 ``` javascript
-// uses the `addExtension` API call to define an action extension called `set`
-require('chainy').create().addExtension('set', 'action', function(currentValue, newValue){
-    return newValue
-})
 
-// or even something that looks like this, which
-// uses the `action` API call to execute an unnamed action
-require('chainy').create().action(function(currentValue, newValue){
-    return newValue
-})
+// using the `action` API call to execute an unnamed action
+require('chainy').create()
+    .action(function(currentValue, newValue){
+        return newValue
+    })
+
+// or via using the `addExtension` API call to define an action extension called `set`
+require('chainy').create()
+    .addExtension('set', 'action', function(currentValue, newValue){
+        return newValue
+    })
 ```
 
 Into something that looks like this:
