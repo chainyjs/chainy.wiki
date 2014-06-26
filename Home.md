@@ -4,7 +4,7 @@ Chainy is a chainable data pipeline for JavaScript, it's like jQuery but for dat
 
 It enables you to create a chain, give it some data, then use functions on the chain to work with the data, just like how jQuery works with DOM elements, except Chainy works with any data type.
 
-It has built-in support for error handling, flow control, asynchronous and synchronous coding styles, among a bunch of other awesome things, while maintaining a concise codebase.
+It has built-in support for error handling, flow control, asynchronous and synchronous coding methods, serial and parallel executions, among a bunch of other awesome things, while maintaining a concise codebase.
 
 The functions on the chains are npm packages, finally bringing the MicroJS movement to all by making it accessible and intuitive. If you are running node v0.11+, we even install missing plugins automatically when you attempt to require them.
 
