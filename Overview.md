@@ -36,7 +36,7 @@ chainy install common
 The following uses the built-in actions `set`, `action` and `done`, as well as the plugin action `map`, to convert each item in the specified array to uppercase then join them together with an exclamation mark at the end:
 
 ``` javascript
-require('chainy').create().require('map')
+require('chainy').create().require('set map')
     .set(['some', 'data'])
     .map(function(itemValue){
         return itemValue.toUpperCase()
@@ -53,7 +53,7 @@ require('chainy').create().require('map')
 You can also use `map` and `action` asynchronously:
 
 ``` javascript
-require('chainy').create().require('map')
+require('chainy').create().require('set map')
     .set(['some', 'data'])
     .map(function(itemValue, next){
         return next(null, itemValue.toUpperCase())
