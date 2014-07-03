@@ -37,13 +37,17 @@ The following uses the built-in actions `set`, `action` and `done`, as well as t
 
 ``` javascript
 require('chainy').create().require('set map')
+    // Set the chain's data to an array of two items
     .set(['some', 'data'])
+    // Capitalize each item, synchronously
     .map(function(itemValue){
         return itemValue.toUpperCase()
     })
+    // Join the chain's data and add an exclamation, synchronously
     .action(function(currentChainValue){
-        return currentChainValue.join(' ')
+        return currentChainValue.join(' ')+'!'
     })
+    // Handle an error (if applicable), and log the output
     .done(function(err, resultChainValue){
         if (err)  throw err
         console.log('result:', resultChainValue)  // result: SOME DATA!
@@ -54,13 +58,17 @@ You can also use `map` and `action` asynchronously:
 
 ``` javascript
 require('chainy').create().require('set map')
+    // Set the chain's data to an array of two items
     .set(['some', 'data'])
+    // Capitalize each item, asynchronously
     .map(function(itemValue, next){
         return next(null, itemValue.toUpperCase())
     })
+    // Join the chain's data and add an exclamation, asynchronously
     .action(function(currentChainValue, next){
         return next(null, currentChainValue.join(' ')+'!')
     })
+    // Handle an error (if applicable), and log the output
     .done(function(err, resultChainValue){
         if (err)  throw err
         console.log('result:', resultChainValue)  // result: SOME DATA!
