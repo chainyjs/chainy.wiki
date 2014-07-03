@@ -10,6 +10,6 @@ The functions on the chains are npm packages, finally bringing the MicroJS movem
 
 This workflow, a combination of jQuery chaining, and the MicroJS package style, brings a powerful combination of maintainability and intuitiveness. Allowing you to build incredibly complex buildings, through tiny re-usable building blocks, with a familiar coding style.
 
-- [Get Started.](https://github.com/chainyjs/chainy/wiki/Overview)
-- [See Showcase.](https://github.com/chainyjs/chainy/wiki/Showcase)
-- [Watch Presentation.](https://www.youtube.com/watch?v=anr0heaHXcE&list=UUDh-MCltU7QCrFvXMt3p8jw)
+- [Get started.](https://github.com/chainyjs/chainy/wiki/Overview)
+- [See showcase.](https://github.com/chainyjs/chainy/wiki/Showcase)
+- [Watch presentation.](https://www.youtube.com/watch?v=anr0heaHXcE&list=UUDh-MCltU7QCrFvXMt3p8jw)
