@@ -1,5 +1,19 @@
 A place to add things that you wish were possible:
 
+
+## DOM
+
+``` javascript
+require('chainy').create()
+	.requireBundle('jquery')
+	.$('#my-input')
+	.val('my input value')
+	.on('click', function(){
+
+	})
+```
+
+
 ## Static Site Generator
 
 ``` javascript
