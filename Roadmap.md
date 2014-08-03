@@ -2,8 +2,6 @@
 
 Released June 23, 2014
 
-Essentials:
-
 - [x] Get it awesome
 - [x] Get it working
 - [x] Figure out extension API
