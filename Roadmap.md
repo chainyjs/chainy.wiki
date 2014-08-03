@@ -20,12 +20,20 @@ Essentials:
   - [x] Figure out if the overhead of having the CLI inside `chainy` is worth it, as the CLI will be installed for every module, when it doesn't have to be. Perhaps best to publish `chainy-cli`, that then exposes `chainy` (it's not, renamed CLI in docs to `chainy-cli`)
 - [x] Finish the documentation
 
-Optionals:
 
-- [ ] Create a website
-- [ ] Create a `fork` and `upstream` extension
+## v1.x
+
+- [ ] Be able to require non-chainy plugins and use them as plugins: #14 
+- [ ] Support more liberal extension names: #11 
+- [ ] Allow for "action/?" extensions to do without the chain data argument while still receiving supplied arguments: #17
 
 
 ## v2
 
 There will be hopefully be no v2.0. Chainy will be final at v1.0, with innovations now occurring in plugins.
+
+
+## Anytime
+
+- [ ] Create a website
+- [ ] Create a `fork` and `upstream` extension
