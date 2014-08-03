@@ -34,4 +34,8 @@ There will be hopefully be no v2.0. With the Chainy core becoming finalised and 
 ## Anytime
 
 - [ ] Create a website
-- [ ] Create a `fork` and `upstream` extension
+
+### Plugin Requests
+
+- [ ] ajax plugin using `request` or some `xhr` clone
+- [ ] jquery equiv of `.end()` for conditional chains
