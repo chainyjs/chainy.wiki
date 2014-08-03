@@ -28,7 +28,7 @@ Released June 23, 2014
 
 ## v2
 
-There will be hopefully be no v2.0. Chainy will be final at v1.0, with innovations now occurring in plugins.
+There will be hopefully be no v2.0. With the Chainy core becoming finalised and innovations continuing over in plugins instead.
 
 
 ## Anytime
