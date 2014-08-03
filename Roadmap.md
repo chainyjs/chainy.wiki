@@ -28,7 +28,7 @@ Released June 23, 2014
 
 ## v2
 
-There will be hopefully be no v2.0. With the Chainy core becoming finalised and innovations continuing over in plugins instead.
+There will hopefully be no v2.0. With the Chainy core becoming finalised and innovations continuing over in plugins instead.
 
 
 ## Anytime
