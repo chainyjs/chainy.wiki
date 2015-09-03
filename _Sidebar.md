@@ -2,10 +2,10 @@
 - [Quick Start](https://github.com/chainyjs/chainy/wiki/Overview)
 - [Mastering Extensions](https://github.com/chainyjs/chainy/wiki/Extensions)
 - [Create Plugins](https://github.com/chainyjs/chainy/wiki/Plugins)
-  - [Browse Plugins](http://npmjs.org/keyword/chainy-plugin)
+  - [Browse Plugins](https://www.npmjs.com/browse/keyword/chainy-plugin)
   - [Official Plugins](https://github.com/chainy-plugins/)
 - [Create Bundles](https://github.com/chainyjs/chainy/wiki/Bundles)
-  - [Browse Bundles](http://npmjs.org/keyword/chainy-bundle)
+  - [Browse Bundles](https://www.npmjs.com/browse/keyword/chainy-bundle)
   - [Official Bundles](https://github.com/chainy-bundles/)
 - [[Showcase]]
   - [[Showcase Wishlist]]
